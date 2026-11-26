@@ -1,4 +1,4 @@
-**[Portfolio](https://eylonkrause.github.io/)** · [NPU model](https://github.com/EylonKrause/NPU-architecture-modeling) · [Arm GitLab](https://gitlab.arm.com/EylonKrause) · [LinkedIn](https://www.linkedin.com/in/eylonkrause/)
+**[Portfolio](https://eylonkrause.github.io/)** · [NPU model](https://github.com/EylonKrause/NPU-architecture-modeling) · [Arm GitLab](https://gitlab.arm.com/EylonKrause)
 
 ## NPU architecture modeling
 
