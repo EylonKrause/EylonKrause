@@ -1,5 +1,3 @@
-Senior hardware algorithm engineer focused on NPU/GPU algorithms, architecture modeling, and numerical correctness.
-
 **[Portfolio](https://eylonkrause.github.io/)** · [NPU model](https://github.com/EylonKrause/NPU-architecture-modeling) · [Arm GitLab](https://gitlab.arm.com/EylonKrause) · [LinkedIn](https://www.linkedin.com/in/eylonkrause/)
 
 ## NPU architecture modeling
